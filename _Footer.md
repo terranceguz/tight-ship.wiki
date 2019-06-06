@@ -1,0 +1,1 @@
+It's better to always know and to navigate life on a tight ship 
